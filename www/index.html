@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FF Aim Trainer</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="wrap">
+<header><span>ANDROID • JAVASCRIPT</span><h1>FF AIM TRAINER</h1><p>Practice companion — not a game hack</p></header>
+<section class="stats"><div><small>HITS</small><b id="hits">0</b></div><div><small>MISSES</small><b id="misses">0</b></div><div><small>ACCURACY</small><b id="accuracy">0%</b></div></section>
+<section class="card"><div class="bar"><h2>Target practice</h2><button id="start">START</button></div><p class="hint">Tap the red targets as they appear. This is a standalone practice game and does not interact with Free Fire.</p><div id="arena" aria-label="Target practice area"><div id="overlay">Press START to practice</div></div><div class="bar bottom"><span id="timer">Time: 30s</span><button id="reset" class="secondary">RESET</button></div></section>
+<section class="card"><h2>Sensitivity notes</h2><label>General <output id="generalVal">90</output><input id="general" type="range" min="0" max="100" value="90"></label><label>Red Dot <output id="redVal">85</output><input id="red" type="range" min="0" max="100" value="85"></label><label>2× Scope <output id="scopeVal">80</output><input id="scope" type="range" min="0" max="100" value="80"></label><p class="hint">These are personal notes saved only in this browser. They do not change in-game settings automatically.</p><button id="save">SAVE MY NOTES</button><p id="message" class="hint" aria-live="polite"></p></section>
+<footer>Unofficial fan-made training tool • Not affiliated with Garena</footer></main><script src="app.js"></script></body></html>
